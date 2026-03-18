@@ -1,6 +1,6 @@
 
-var name = "thamaraielangovan";
-var name = "thamaraielangovan"
+var name = "thamarai";
+var name = "thamarai"
 
 console.log(name);
 
